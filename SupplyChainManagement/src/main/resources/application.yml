@@ -1,0 +1,30 @@
+spring:
+  application:
+    name: SupplyChainManagement
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/supplychainapp_db
+    username: postgres
+    password: pass
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+app:
+  jwt:
+    secret: supplychain-super-secret-key-2026-change-this-key
+    accessTokenExpirationMs: 900000        # 15 minutes
+    refreshTokenExpirationMs: 604800000    # 7 days
+
+appseed:
+    admin:
+      name: "Admin"
+      email: "admin@supplychain.com"
+      password: "Admin@123"
+      role: "ADMIN"
+
